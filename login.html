@@ -1,0 +1,62 @@
+
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تسجيل الدخول - HMSH</title><link rel="stylesheet" href="css/styles.css"></head>
+<body class="lang-rtl">
+
+<header class="header">
+  <div class="header-inner container">
+    <div class="brand">
+      <div class="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+      <a href="index.html" style="display:flex;align-items:center;gap:10px">
+        <img src="assets/logo.jpg" alt="HMSH">
+        <div>HMSH</div>
+      </a>
+    </div>
+    <div class="search"><input placeholder="" data-i18n="search"></div>
+    <div class="actions" id="headerActions"></div>
+  </div>
+  <nav class="nav" id="mainNav">
+    <div class="container" style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+      <a href="figures.html" data-i18n="figures">فيقر</a>
+      <a href="clothes.html" data-i18n="clothes">ملابس</a>
+      <a href="accessories.html" data-i18n="accessories">اكسسوارات</a>
+      <a href="profile.html">الملف الشخصي</a>
+      <a href="support.html">الدعم الفني</a>
+      <a href="admin.html">لوحة الإدارة</a>
+    </div>
+  </nav>
+</header>
+
+<div class="container">
+  <h3>تسجيل / إنشاء حساب</h3>
+  <form id="authForm" class="card" style="padding:16px">
+    <div class="field"><label>الاسم</label><input name="name" required></div>
+    <div class="field"><label>رقم الجوال</label><input name="phone" required></div>
+    <div class="field"><label>البريد الإلكتروني</label><input name="email" type="email" required></div>
+    <button class="btn primary">دخول</button>
+  </form>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="cols">
+      <div>
+        <div class="badge">HMSH • متجر</div>
+        <div style="margin-top:8px">آراء العملاء</div>
+        <div id="footerReviews">
+          ⭐⭐⭐⭐⭐ "رائع" — عبدالله<br>
+          ⭐⭐⭐⭐ "خدمة ممتازة" — نوف
+        </div>
+      </div>
+      <div>
+        <div><b>تواصل معنا</b></div>
+        <div>البريد: support@hmsh.store</div>
+        <div>الجوال: +966 55 000 0000</div>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="js/app.js"></script>
+
+</body></html>
